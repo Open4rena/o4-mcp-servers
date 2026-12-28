@@ -1,0 +1,26 @@
+{
+  "name": "@open4rena/mcp-google-workspace",
+  "version": "0.1.0",
+  "description": "Zero-dependency MCP stdio server for Gmail, Google Calendar, Drive, Docs, and Sheets with OAuth 2.0 PKCE.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "o4-mcp-google-workspace": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Open4rena/o4-connectors.git",
+    "directory": "packages/mcp-google-workspace"
+  }
+}
