@@ -20,7 +20,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/Open4rena/o4-connectors.git",
+    "url": "https://github.com/Open4rena/o4-mcp-servers.git",
     "directory": "packages/mcp-microsoft-365"
   }
 }

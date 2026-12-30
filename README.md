@@ -1,4 +1,4 @@
-# o4 Connectors
+# o4 MCP Servers
 
 First-party MCP servers maintained by Open4rena for ecosystems without an official vendor MCP endpoint.
 
